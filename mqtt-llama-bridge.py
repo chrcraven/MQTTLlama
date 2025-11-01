@@ -30,7 +30,7 @@ def query_llama(prompt, system_message=None, temperature=0.1, max_tokens=500):
                 "temperature": temperature,
                 "max_tokens": max_tokens
             },
-            timeout=60
+        timeout=None
         )
         response.raise_for_status()
         
